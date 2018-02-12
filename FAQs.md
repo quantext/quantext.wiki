@@ -1,7 +1,9 @@
 ### How do I get my question and response data into Quantext?
-Quantext accepts MS Excel files and takes advantage of multiple sheets to handle the responses to more than one question. You need to ensure your data is set out in the format specified in our [Data File Format Guide](https://www.quantext.org/static/files/Quantext%20Data%20File%20Format%20Guide%20v0.5.pdf)
+Quantext accepts MS Excel files and takes advantage of multiple sheets to handle the responses to more than one question. You need to ensure your data is set out in the format specified in our [Data File Format Guide](https://www.quantext.org/static/files/Quantext%20Data%20File%20Format%20Guide%20v1.0.1.pdf)
 ### Is there a guide or documentation to get me started using Quantext?
-Yes, here is our [basic guide](https://www.quantext.org/static/files/Quantext%20Quick%20Reference%20v0.5.pdf) and check the [Quantext Workbench](https://workbench.quantext.org/) for how-to screencasts, use cases and contributions from others using Quantext.
+Yes, here is our [basic guide](https://www.quantext.org/static/files/Quantext%20Quick%20Reference%20v1.0.1.pdf) and check the [Quantext Workbench](https://workbench.quantext.org/) for how-to screencasts, use cases and contributions from others using Quantext.
+### I get an "Oops, unexpected error" when I try to upload my file.
+Check your file is in the format expected by Quantext. Refer to our [Data File Format Guide](https://www.quantext.org/static/files/Quantext%20Data%20File%20Format%20Guide%20v1.0.1.pdf) for details.
 ### How secure is data uploaded to Quantext? 
 The demonstration Quantext site is secure and hosted by a cloud-based service (AWS). We take all care but no responsibility for your data. Use at your own risk. We do recommend that you anonymise any data prior to uploading to Quantext. If you choose to install Quantext on your own servers you should discuss data security with your IT service provider. We hope to provide a hosted Quantext service later in 2018 and will provide an update on our policy regarding data security at that time.
 ### Why have my question numbers disappeared?
